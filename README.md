@@ -6,7 +6,7 @@
   <a href="#español">🇲🇽 Español</a> · <a href="#english">🌎 English</a>
   <br><br>
   <a href="https://laostudio.site/"><img src="https://img.shields.io/badge/LAO%20Studio-Web-244e79?style=for-the-badge&logo=cloudflare&logoColor=white" alt="LAO Studio"></a>
-  <a href="https://discord.gg/kWUgE93qgg"><img src="https://img.shields.io/badge/Discord-Contacto-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
+  <a href="https://discord.gg/bkfBdNpDxN"><img src="https://img.shields.io/badge/Discord-Contacto-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
   <a href="https://github.com/ItsExtun-Dev"><img src="https://img.shields.io/badge/GitHub-ItsExtun--Dev-30363d?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
 </p>
 
@@ -44,11 +44,11 @@ I enjoy building experiences for communities, including web applications, Minecr
 
 ## 🤝 Contacto / Contact
 
-¿Tienes una idea o quieres colaborar? Escríbeme por Discord o consulta la web de LAO Studio.
+¿Tienes una idea o quieres colaborar? Escríbeme a través del Discord de LAO Studio o consulta la web del estudio.
 
-Have a project idea or want to collaborate? Reach out on Discord or visit LAO Studio's website.
+Have a project idea or want to collaborate? Reach out through LAO Studio's Discord server or visit the studio's website.
 
-- 💬 [Discord](https://discord.gg/kWUgE93qgg)
+- 💬 [Discord · LAO Studio](https://discord.gg/bkfBdNpDxN)
 - 🌐 [LAO Studio](https://laostudio.site/)
 - 📨 [Formulario de contacto / Contact form](https://web.laostudio.site/contacto)
 
