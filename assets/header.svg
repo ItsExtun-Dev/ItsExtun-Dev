@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-labelledby="title">
+<title id="title">ItsExtun — Developer</title>
+<defs>
+  <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#0c1424"/><stop offset="1" stop-color="#152945"/></linearGradient>
+  <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#7ea8de" stroke-opacity=".12"/></pattern>
+</defs>
+<rect width="1280" height="360" rx="26" fill="url(#bg)"/><rect x="912" width="368" height="360" rx="26" fill="url(#grid)"/>
+<rect x="17" y="17" width="1246" height="326" rx="19" fill="none" stroke="#3d5879"/>
+<g font-family="Verdana,Arial,sans-serif">
+<rect x="65" y="47" width="382" height="50" rx="25" fill="#1e3555" stroke="#4c729e"/>
+<circle cx="91" cy="72" r="5" fill="#a5d3ff"/><text x="110" y="79" font-size="17" font-weight="700" letter-spacing="1.1" fill="#d4e8ff">DEVELOPER / DESARROLLADOR</text>
+<text x="61" y="191" font-size="91" font-weight="700" fill="#f5f8ff" letter-spacing="-3">Its<tspan fill="#9bc7ff">Extun</tspan></text>
+<rect x="65" y="218" width="66" height="5" rx="2.5" fill="#91c3ff"/>
+<text x="65" y="272" font-size="28" fill="#c5d9f1">Minecraft · Web Dev · Discord Bots</text>
+<text x="65" y="313" font-size="20" fill="#8daed1">Founder / Fundador — LAO Studio</text>
+</g>
+<g transform="translate(1088 180)">
+<circle r="128" fill="none" stroke="#3c638f" stroke-width="2"/><circle r="103" fill="none" stroke="#749ac6" stroke-dasharray="2 9"/>
+<rect x="-84" y="-84" width="168" height="168" rx="30" fill="#203b61" stroke="#81b0df" stroke-width="2"/>
+<path d="M-38 -29L-66 0l28 29M38 -29L66 0L38 29M14 -43L-14 43" stroke="#e6f2ff" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<path d="M-110 -102l5 11 11 5-11 5-5 11-5-11-11-5 11-5z" fill="#b2daff"/>
+<circle cx="107" cy="85" r="6" fill="#9bc7ff"/>
+</g>
+</svg>
